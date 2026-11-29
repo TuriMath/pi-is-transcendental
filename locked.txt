@@ -1,1 +1,4 @@
 # sha256  path. Statements locked after their A<->B PR merged. Lines are only ever added (scripts/gate.py, check 6).
+9cec18ea3b90fcc16b76db442da1564c0a7389b41f0e14c7be74e2f0ce9c613e  Theorems/PiIsTranscendental/A.lean
+40e17ce4f30d3e8bd9a996bddd5773dcb7da20da0e37e630f5cabb02b26bf783  Theorems/PiIsTranscendental/B.lean
+cc5fc7562ac5eb650577a16e2a7814da394592a937368664fb4098d7d6daff90  Theorems/PiIsTranscendental/Equiv.lean
