@@ -2,3 +2,4 @@
 import Theorems.PiIsTranscendental.A
 import Theorems.PiIsTranscendental.B
 import Theorems.PiIsTranscendental.Equiv
+import Theorems.PiIsTranscendental.Proof

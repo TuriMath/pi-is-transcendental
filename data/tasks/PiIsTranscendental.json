@@ -1,0 +1,29 @@
+{
+  "slug": "PiIsTranscendental",
+  "issue": "TuriMath/pi-is-transcendental#1",
+  "tier": 2,
+  "source": "Wikipedia, Pi (Irrationality and normality; History: Modern); Freek 100 item 53; Lindemann, Math. Ann. 20 (1882)",
+  "statement_provenance": "blind-double",
+  "verdict": "proved",
+  "attempts": {"formalize_rounds": 1, "equiv": 1, "prove": 1},
+  "mathlib_lemmas": [
+    "LindemannWeierstrass.exp_polynomial_approx",
+    "Polynomial.pow_smul_sum_map_aroots_aeval_mem_range_algebraMap",
+    "MvPolynomial.symmetricSubalgebra.aevalMultiset_map_aroots_mem_range_algebraMap",
+    "MvPolynomial.symmetricSubalgebra.aevalMultiset_map",
+    "IsFractionRing.aroots_integerNormalization",
+    "IsFractionRing.coeff_integerNormalization_eq_zero_iff",
+    "Polynomial.lifts_iff_coeff_lifts",
+    "Polynomial.map_divByMonic",
+    "Polynomial.roots_multiset_prod_X_sub_C",
+    "Complex.exp_pi_mul_I",
+    "Finset.prod_one_add",
+    "FloorSemiring.tendsto_mul_pow_div_factorial_sub_atTop",
+    "Nat.exists_infinite_primes",
+    "minpoly.aeval"
+  ],
+  "calibration": false,
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "notes": "Lindemann's argument specialised to pi, about 220 lines. Mathlib supplies the analytic Hermite bound (exp_polynomial_approx) and the 'symmetric functions of roots are rational' lemmas from its Lindemann-Weierstrass groundwork; we add the algebra: the polynomial prod_S (X - sum_{j in S} alpha_j) over subsets of conjugates of i*pi is symmetric, hence rational; split off zero roots, clear denominators, and run the p-adic/size contradiction. First attempts failed only on small API issues: map_sum firing on C before Polynomial.map, a dependent rewrite of q.aroots inside Multiset.ToType, and integerNormalization lemmas living under IsFractionRing."
+}
